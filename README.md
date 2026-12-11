@@ -1,6 +1,6 @@
 # Bank Transaction Fraud Risk Analysis | MySQL
 
-A SQL-based fraud detection project built on the [ULB Credit Card Fraud Detection dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud) (284,807 real anonymized transactions, 492 labeled fraud cases). The project models transactions into a relational schema and uses window functions, CTEs, and statistical heuristics to detect and validate fraud patterns in SQL.
+A SQL-based fraud detection project models transactions into a relational schema and uses window functions, CTEs, and statistical heuristics to detect and validate fraud patterns in SQL.
 
 ## Overview
 
