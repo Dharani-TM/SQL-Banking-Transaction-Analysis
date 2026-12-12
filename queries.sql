@@ -96,3 +96,4 @@ SELECT
     SUM(CASE WHEN is_fraud = 1 THEN 1 ELSE 0 END) AS true_positives,
     ROUND(SUM(CASE WHEN is_fraud = 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS precision_pct
 FROM flagged_v2;
+-- Updated for GitHub language detection
